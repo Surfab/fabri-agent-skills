@@ -112,3 +112,9 @@ docs/gdpr.md
 ## License
 
 [MIT](LICENSE) © 2026 Fabrizio Quaglio Cotti
+
+## Custom setup
+
+I can configure the skills for a firm or a sales team: the REJECT threshold, which channels to check and the tone of the next step. Before handing them over, we test the setup together on a few of your real leads.
+
+Contact: [LinkedIn](https://www.linkedin.com/in/fquagliocotti/)

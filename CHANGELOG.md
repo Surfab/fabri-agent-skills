@@ -2,6 +2,10 @@
 
 ## 2026-12-03
 
+### Docs: custom setup section
+
+Nuova sezione "Custom setup" in `README.md` e "Configurazione su misura" in `README.it.md`: configurazione delle skill per uno studio o un team, con contatto via LinkedIn. Aggiunto `.gitignore` (`dist/`, `.DS_Store`). Le skill non cambiano.
+
 Prima pubblicazione in questo repository. Le due skill sono pubbliche dal 15/10/2026 in [Surfab/lead-qualifier](https://github.com/Surfab/lead-qualifier), con licenza MIT. Questo repository le riprende dal tag `v1.3.4` senza modifiche.
 
 ### lead-qualifier 1.3.1

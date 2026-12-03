@@ -108,3 +108,9 @@ docs/gdpr.md
 ## Licenza
 
 [MIT](LICENSE) © 2026 Fabrizio Quaglio Cotti
+
+## Configurazione su misura
+
+Posso configurare le skill per uno studio o un team commerciale: la soglia di REJECT, i canali da controllare e il tono del next step. Prima della consegna proviamo insieme la configurazione su alcuni tuoi lead reali.
+
+Contatto: [LinkedIn](https://www.linkedin.com/in/fquagliocotti/)
